@@ -1,6 +1,6 @@
 Welcome to the 2022-Algorithm-Study wiki!
 
-## Leetcode Problems From Study Plan✨
+## 📍Leetcode Problems From Study Plan
 
 ### Day 1. Binary Search
 [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
@@ -394,3 +394,5 @@ Locked
 Hard
 Acceptance 20.0%
 Locked
+
+## 📍[프로그래머스 고득점 KIT](https://chloeelog2021.notion.site/KAKAO-BLIND-3-21c9ac7180d14874a5c7ba6848da305e)
